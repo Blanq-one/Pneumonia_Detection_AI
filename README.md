@@ -1,5 +1,3 @@
-<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/9c6fd5f8-8ee3-4431-bda2-f4739c94380f" /># Medical Imaging AI – Explainable Pneumonia Detection
-
 ## Overview
 
 This project builds a transferable, explainable pneumonia detector for chest X-ray images. It follows an MVC architecture and respects SOLID principles, providing a clean separation between data/model logic, orchestration controllers, and user-facing views.
