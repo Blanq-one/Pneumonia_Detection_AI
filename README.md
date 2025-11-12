@@ -1,4 +1,4 @@
-# Medical Imaging AI – Explainable Pneumonia Detection
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/9c6fd5f8-8ee3-4431-bda2-f4739c94380f" /># Medical Imaging AI – Explainable Pneumonia Detection
 
 ## Overview
 
@@ -74,7 +74,11 @@ The `frontend/` directory contains a Vite + React + Tailwind CSS experience alig
 - Checkpoints are saved to `checkpoints/best_model.pt`. Update `config.yaml` to change paths or hyperparameters.
 - Adjust data augmentations in `app/data/transforms.py` and trainer settings in `app/services/trainer.py` for further experimentation.
 
-## License
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/ea77a998-f74c-4979-b069-b41034277912" />
+<img width="1600" height="853" alt="image" src="https://github.com/user-attachments/assets/ceed00b3-c125-4a2d-b740-2f65d041ed82" />
+<img width="1600" height="858" alt="image" src="https://github.com/user-attachments/assets/f3d7a8b6-1eed-493a-9985-f217d5123307" />
 
-Pending selection. Update `LICENSE` file accordingly.
+
+
+
 
