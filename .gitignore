@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Data artifacts
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.tgz
+data/**/*.7z
+
+# Experiment artifacts
+checkpoints/
+outputs/
+reports/
+logs/
+
+# Streamlit
+.streamlit/
+
+# Coverage / test
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# Dataset (keep directory placeholder only)
+data/
+!data/.gitkeep
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.vite/

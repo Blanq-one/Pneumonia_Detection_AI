@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-textPrimary font-sans;
+}
+
+.glass {
+  @apply bg-card backdrop-blur-xl border border-white/10 shadow-glass rounded-3xl;
+}
+
+.glow {
+  box-shadow: 0 0 20px rgba(0, 102, 255, 0.35);
+}
+
